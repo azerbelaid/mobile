@@ -1,0 +1,3 @@
+Before running the app, connect your own Firebase project.
+Follow the Firebase setup section in README.md.
+Do not share google-services.json or firebase_options.dart publicly.
